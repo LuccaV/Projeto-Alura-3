@@ -17,7 +17,7 @@ if response.status_code == 200:
             "item": item['Item'],
             "price": item['price'],
             "description": item['description']
-        })
+        }) 
 
 
 else: 
